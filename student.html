@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f4f8;
+            margin: 20px;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #17365d;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        h2 {
+            color: #1769aa;
+        }
+
+        /* 1. LINK PSEUDO-CLASSES */
+
+        a:link {
+            color: blue;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        a:hover {
+            color: green;
+        }
+
+        a:active {
+            color: red;
+        }
+
+        /* 2. HOVER AND ACTIVE */
+
+        button {
+            background-color: #1769aa;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        button:active {
+            transform: scale(0.8);
+        }
+
+        /* 3. FOCUS */
+
+        input:focus {
+            background-color: #e3f2fd;
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        /* 4. CHECKED */
+
+        input:checked + label {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* 5. ENABLED AND DISABLED */
+
+        input:enabled {
+            border: 2px solid green;
+        }
+
+        input:disabled {
+            background-color: lightgray;
+            border: 2px dashed gray;
+        }
+
+        /* 6. REQUIRED, VALID AND INVALID */
+
+        input:required {
+            border-left: 5px solid orange;
+        }
+
+        input:valid {
+            border-color: green;
+        }
+
+        input:invalid {
+            border-color: red;
+        }
+
+        /* 7. FIRST, LAST AND NTH CHILD */
+
+        .subjects li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        .subjects li:last-child {
+            color: red;
+        }
+
+        .subjects li:nth-child(3) {
+            text-decoration: underline;
+        }
+
+        /* Table styling */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #1769aa;
+            color: white;
+        }
+
+        tr:nth-child(odd) {
+            background-color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #dceeff;
+        }
+
+        tr:hover {
+            background-color: #ffe082;
+        }
+
+        /* 8. FIRST OF TYPE */
+
+        .notice p:first-of-type {
+            color: purple;
+            font-size: 20px;
+        }
+
+        /* 9. NOT */
+
+        .courses span {
+            display: inline-block;
+            padding: 8px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        .courses span:not(.important) {
+            background-color: lightgray;
+        }
+
+        .courses span.important {
+            background-color: gold;
+        }
+
+        /* 10. EMPTY */
+
+        .box {
+            display: inline-block;
+            width: 120px;
+            height: 50px;
+            margin: 10px;
+            text-align: center;
+            line-height: 50px;
+            background-color: lightgreen;
+        }
+
+        .box:empty {
+            background-color: pink;
+            border: 2px dashed red;
+        }
+
+        /* 11. TARGET */
+
+        .info {
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        .info:target {
+            background-color: yellow;
+            border: 3px solid orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>STUDENT DASHBOARD</h1>
+
+    <!-- 1. LINK PSEUDO-CLASSES -->
+    <section>
+        <h2>1. Student Resources</h2>
+
+        <a href="https://www.google.com">Google</a>
+        <br><br>
+
+        <a href="https://www.wikipedia.org">Wikipedia</a>
+    </section>
+
+    <!-- 2. HOVER AND ACTIVE -->
+    <section>
+        <h2>2. Submit Assignment</h2>
+
+        <p>Move your mouse over the button and click it.</p>
+
+        <button>Submit Assignment</button>
+    </section>
+
+    <!-- 3. FOCUS -->
+    <section>
+        <h2>3. Student Login</h2>
+
+        <input type="text" placeholder="Enter username">
+        <input type="password" placeholder="Enter password">
+    </section>
+
+    <!-- 4. CHECKED -->
+    <section>
+        <h2>4. Select Your Skills</h2>
+
+        <input type="checkbox" id="html">
+        <label for="html">HTML</label>
+
+        <br>
+
+        <input type="checkbox" id="css">
+        <label for="css">CSS</label>
+
+        <br>
+
+        <input type="checkbox" id="js">
+        <label for="js">JavaScript</label>
+    </section>
+
+    <!-- 5. ENABLED AND DISABLED -->
+    <section>
+        <h2>5. Student Information</h2>
+
+        <input type="text" placeholder="Editable name">
+
+        <br>
+
+        <input type="text" value="University ID: 12345" disabled>
+    </section>
+
+    <!-- 6. REQUIRED, VALID AND INVALID -->
+    <section>
+        <h2>6. Registration Form</h2>
+
+        <form>
+            <input type="email" placeholder="Enter email" required>
+
+            <br><br>
+
+            <input type="text" placeholder="Enter full name" required>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <!-- 7. FIRST, LAST AND NTH CHILD -->
+    <section>
+        <h2>7. Subjects</h2>
+
+        <ul class="subjects">
+            <li>Mathematics</li>
+            <li>Computer Science</li>
+            <li>Web Technology</li>
+            <li>Physics</li>
+            <li>English</li>
+        </ul>
+
+        <h2>Student Marks</h2>
+
+        <table>
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>85</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Aman</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Priya</td>
+                <td>78</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Simran</td>
+                <td>95</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- 8. FIRST OF TYPE -->
+    <section class="notice">
+        <h2>8. University Notice</h2>
+
+        <p>Welcome to the student portal.</p>
+
+        <p>Submit your assignments before the deadline.</p>
+
+        <p>Check your examination schedule regularly.</p>
+    </section>
+
+    <!-- 9. NOT -->
+    <section>
+        <h2>9. Available Courses</h2>
+
+        <div class="courses">
+            <span>HTML</span>
+            <span class="important">CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+        </div>
+    </section>
+
+    <!-- 10. EMPTY -->
+    <section>
+        <h2>10. Student Status</h2>
+
+        <div class="box">Present</div>
+
+        <div class="box"></div>
+    </section>
+
+    <!-- 11. TARGET -->
+    <section>
+        <h2>11. Examination Information</h2>
+
+        <a href="#exam1">Semester 1</a> |
+        <a href="#exam2">Semester 2</a>
+
+        <div class="info" id="exam1">
+            Semester 1 Examination: December
+        </div>
+
+        <div class="info" id="exam2">
+            Semester 2 Examination: May
+        </div>
+    </section>
+
+</body>
+</html>
