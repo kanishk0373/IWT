@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal | Pure HTML</title>
+     <style>
+        /* ---------- default and common style for entire page ---------- */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f6f8;
+            color: #222222;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid rgb(21, 30, 147);
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+
+        code {
+            background-color:whitesmoke;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+
+        /* ---------- 1. ::before ---------- */
+        /* Adds content at the START of an element */
+        .tip::before {
+            content: "Welcome ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::after ---------- */
+        /* Adds content at the END of an element */
+        .abc::after{
+            content: " *";
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* ---------- 3. ::first-letter ---------- */
+        /* Styles only the first letter of a block of text */
+        .drop-cap::first-letter {
+            font-size: 34px;
+            font-weight: bold;
+            color: darkblue;
+                 /* lets the text wrap around the letter */
+            line-height: 0.4;
+            margin-right: 9px;
+        }
+
+        /* ---------- 4. ::first-line ---------- */
+        /* Styles only the first line of a block of text */
+        .intro::first-line {
+            font-weight: bold;
+            font-size: 50px;
+            color: purple;
+        }
+
+        /* ---------- 5. ::selection ---------- */
+        /* Styles the text that the user highlights */
+        .highlight::selection {
+            background-color: rgb(255, 238, 50);
+            color: rgb(215, 28, 3);
+        }
+
+        /* ---------- 6. ::marker ---------- */
+        /* Styles the bullet or number of a list item */
+        .fruits li::marker {
+            color: rgb(54, 88, 202);
+            font-size: 22px;
+        }
+
+        input {
+            padding: 8px;
+            width: 100%;
+            box-sizing: border-box;  /* keeps the padding inside the width */
+        }
+        
+        /* ---------- 7. ::placeholder ---------- */
+        /* Styles the hint text inside an input box */
+        input::placeholder {
+            color: teal;
+            font-style: italic;
+        }
+
+        /* ---------- Bonus: a shape made with ::after ---------- */
+        /* An empty content value ("") is useful for decoration */
+        .underline::after {
+            content: "";
+            display: block;       /* needed so width and height work */
+            width: 250px;
+            height: 4px;
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="intro">Student Portal Dashboard</h2>
+
+    <!-- Navigation Menu Section -->
+    <p>
+        <a href="#academic">Academic Info</a> | 
+        <a href="#courses">My Courses</a> | 
+        <a href="#feedback">Submit Feedback</a>
+    </p>
+
+    <hr>
+
+    <!-- Section 1: Academic Info -->
+    <div id="info">
+        <h3 class="tip">Mr.Kanishk</h3>
+        <p class="abc">Roll Number: 2026CS101</p>
+        <p class="highlight">Current SEMESTER: First</p>
+        <p>Attendance: 90%</p>
+    </div>
+
+    <hr>
+
+    <!-- Section 2: Course List -->
+    <div id="courses">
+        <h3 class="drop-cap">Registered Courses</h3>
+        <table border="1" cellpadding="5" cellspacing="0">
+            <tr>
+                <th>Subject Code</th>
+                <th>Subject Name</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>CS-101</td>
+                <td>Web Technologies</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>CS-102</td>
+                <td>SPC</td>
+                <td>Active</td>
+            </tr>
+             <tr>
+                <td>CS-103</td>
+                <td>LAC</td>
+                <td>Active</td>
+            </tr>
+             <tr>
+                <td>CS-104</td>
+                <td>FCS</td>
+                <td>Active</td>
+            </tr>
+        </table>
+    </div>
+
+    <hr>
+
+    <!-- Section 3: Feedback Form -->
+    <div id="feedback">
+        <h3 class="underline">Helpdesk & Feedback Form</h3>
+        <form action="#" method="get">
+            <p>
+                <label>Issue Type:</label><br>
+                <select required>
+                    <option value="">-- Select One --</option>
+                    <option value="exam">Exam Registration</option>
+                    <option value="fees">Fee Query</option>
+                </select>
+            </p>
+            
+            <p>
+                <label>Your Message:</label><br>
+                <input type="text" placeholder="Describe your issue here..." required>
+            </p>
+            
+            <p>
+                <button type="submit">Submit Request</button>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>
